@@ -35,6 +35,9 @@ The analysis investigated:
 ├── LICENSE
 ├── README.md
 ├── requirements.txt
+├── data/
+│   ├── test_metadata
+│   └── train_metadata
 └── scripts/
     ├── baseline_pt_linear_svc.py
     ├── baseline_pt_log_reg.py
@@ -131,14 +134,14 @@ Balanced accuracy and macro F1 were considered alongside overall accuracy becaus
 
 ## Data
 
-The complete k-mer matrices and associated isolate metadata used in this study are not included in this repository due to file size and data-access considerations.
+The isolate metadata can be found in the data folder, however, the complete k-mer matrices used in this study are not included in this repository due to file size and data-access considerations.
 
 The analysis scripts expect the following input files:
 
-- `train_metadata`
-- `test_metadata`
-- `assembly_kmer_RF_STEC_14-18.txt`
-- `assembly_kmer_RF_STEC_19.txt`
+- `train_metadata` *(included)*
+- `test_metadata` *(included)*
+- `assembly_kmer_RF_STEC_14-18.txt` *(not included)*
+- `assembly_kmer_RF_STEC_19.txt` *(not included)*
 
 The training dataset contains isolates from 2014–2018, while the independent test dataset contains isolates from 2019.
 
